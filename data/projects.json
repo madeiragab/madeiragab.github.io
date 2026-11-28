@@ -1,5 +1,26 @@
 [
   {
+    "name": "newlife",
+    "description": "Simulador de vida em português para Windows e Android: genética, escola, carreiras, relações, crimes, lutas e modos fictícios.",
+    "html_url": "https://github.com/madeiragab/newlife",
+    "homepage": "https://madeiragab.github.io/newlife/",
+    "language": "JavaScript",
+    "topics": [
+      "android",
+      "game",
+      "javascript",
+      "jogo",
+      "life-simulator",
+      "portifolio",
+      "pt-br",
+      "simulador-de-vida",
+      "simulation",
+      "windows"
+    ],
+    "stargazers_count": 1,
+    "updated_at": "2026-11-09T00:48:23Z"
+  },
+  {
     "name": "tcc-simulador-ia",
     "description": "Simulador tático (TCC) para avaliar a qualidade estratégica de agentes de IA em ambientes de decisão.",
     "html_url": "https://github.com/madeiragab/tcc-simulador-ia",
@@ -44,27 +65,6 @@
     ],
     "stargazers_count": 1,
     "updated_at": "2026-11-12T15:00:14Z"
-  },
-  {
-    "name": "newlife",
-    "description": "Simulador de vida em português para Windows e Android: genética, escola, carreiras, relações, crimes, lutas e modos fictícios.",
-    "html_url": "https://github.com/madeiragab/newlife",
-    "homepage": "https://madeiragab.github.io/newlife/",
-    "language": "JavaScript",
-    "topics": [
-      "android",
-      "game",
-      "javascript",
-      "jogo",
-      "life-simulator",
-      "portifolio",
-      "pt-br",
-      "simulador-de-vida",
-      "simulation",
-      "windows"
-    ],
-    "stargazers_count": 1,
-    "updated_at": "2026-11-09T00:48:23Z"
   },
   {
     "name": "lastro",
