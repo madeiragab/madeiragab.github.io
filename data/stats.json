@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T20:50:42.539Z",
+  "updated_at": "2026-12-24T20:46:56.697Z",
   "user": "madeiragab",
   "total_last_year": 2171,
   "days": [
@@ -1473,6 +1473,10 @@
     },
     {
       "date": "2026-12-23",
+      "count": 0
+    },
+    {
+      "date": "2026-12-24",
       "count": 0
     }
   ]
